@@ -1,0 +1,54 @@
+# =========================
+# Environment & secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# Writable / runtime
+# =========================
+/writable/*
+!/writable/.htaccess
+!/writable/index.html
+
+# =========================
+# Cache & logs
+# =========================
+/writable/cache/*
+/writable/debugbar/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+
+# =========================
+# Vendor (Composer)
+# =========================
+/vendor/
+
+# =========================
+# IDE / OS
+# =========================
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Node / frontend (if any)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# =========================
+# Tests / coverage
+# =========================
+/tests/_support/_generated/
+coverage/
+
+# =========================
+# CI4 misc
+# =========================
+phpunit.xml
+phpunit.xml.dist
+spark.lock
